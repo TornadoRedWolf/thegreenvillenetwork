@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Greenville Network | GVRP Roleplay Community</title>
+  <meta name="description" content="Serving realistic Greenville roleplays since November 2026. Active L.E.O, Fire & EMS, custom DMV plate system, and daily hosted sessions." />
+
+  <!-- Discord & Social Media Embed Preview -->
+  <meta property="og:title" content="The Greenville Network | GVRP" />
+  <meta property="og:description" content="Realistic Greenville roleplay sessions, active L.E.O / Fire / EMS, custom DMV plate lookups, and daily hosts. Join today!" />
+  <meta property="og:image" content="https://i.ibb.co/S4pyM4BJ/TGVNW.gif" />
+  <meta name="theme-color" content="#FF6600" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <style>
+    :root {
+      --bg-dark: #0b0c10;
+      --bg-card: #13151c;
+      --bg-card-hover: #191c26;
+      --accent: #ff6600;
+      --accent-glow: rgba(255, 102, 0, 0.35);
+      --gold: #ffd700;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border: #242836;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 12, 16, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 0.5rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 700 !important;
+      box-shadow: 0 0 16px var(--accent-glow);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 102, 0, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(255, 102, 0, 0.4);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.4px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 2.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.9rem 1.75rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 24px var(--accent-glow);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .hero-banner {
+      max-width: 860px;
+      margin: 0 auto;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--accent);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.65), 0 0 30px var(--accent-glow);
+    }
+
+    .hero-banner img {
+      width: 100%;
+      display: block;
+    }
+
+    /* Section Headings */
+    section {
+      padding: 4rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.75rem;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.6rem;
+      transition: transform 0.2s, border-color 0.2s, background 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+
+    .card-icon {
+      font-size: 1.8rem;
+      margin-bottom: 0.75rem;
+      display: inline-block;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-main);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* How to Join Steps */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .step {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.4rem;
+    }
+
+    .step-num {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--accent);
+      letter-spacing: 1px;
+      margin-bottom: 0.35rem;
+    }
+
+    .step h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .step p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* Rules List */
+    .rules-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .rule-item {
+      display: flex;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .rule-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .rule-tag {
+      background: rgba(255, 102, 0, 0.16);
+      color: var(--accent);
+      font-weight: 800;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      height: fit-content;
+      font-size: 0.85rem;
+    }
+
+    /* Live Discord Widget */
+    .widget-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .widget-wrap iframe {
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      max-width: 100%;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 680px) {
+      .nav-links a:not(.nav-cta) {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#" class="nav-brand">🚗 <span>THE GREENVILLE NETWORK</span></a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#departments">Departments</a>
+      <a href="#how-to-join">How to Join</a>
+      <a href="#rules">Rules</a>
+      <a href="#live-discord">Live Server</a>
+      <a href="https://discord.gg/7ypb3Z4G6A" target="_blank" class="nav-cta">Join Discord</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="badge">● SERVING REALISTIC ROLEPLAYS SINCE NOVEMBER 2026</div>
+      <h1>Welcome to <span>The Greenville Network</span></h1>
+      <p>
+        Experience organized, realistic Greenville roleplay sessions backed by active staff, a custom 24/7 DMV &amp; session bot, emergency services, and daily community cruises.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="https://discord.gg/7ypb3Z4G6A" target="_blank" class="btn btn-primary">
+          🚀 Join Main Discord Server
+        </a>
+        <a href="https://discord.gg/4E2EqunDW9" target="_blank" class="btn btn-secondary">
+          🎫 Open Support / Ticket Server
+        </a>
+      </div>
+
+      <div class="hero-banner">
+        <img src="https://i.ibb.co/S4pyM4BJ/TGVNW.gif" alt="The Greenville Network Animated Banner" />
+      </div>
+    </div>
+  </header>
+
+  <!-- Server Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Built for Serious &amp; Fun Roleplay</h2>
+        <p>Custom automation and dedicated moderation keep every session smooth from startup to over.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <span class="card-icon">🤖</span>
+          <h3>Custom 24/7 Network Bot</h3>
+          <p>Automated session startups, gated Early Access code buttons, live host leaderboards, and instant DMV plate lookups.</p>
+        </div>
+
+        <div class="card">
+          <span class="card-icon">🚘</span>
+          <h3>DMV Plate &amp; Garage System</h3>
+          <p>Register your vehicles and custom vanity plates in Discord so L.E.O and checkpoint staff can verify your specs live.</p>
+        </div>
+
+        <div class="card">
+          <span class="card-icon">⚡</span>
+          <h3>Early Access Perks</h3>
+          <p>Server Boosters, Content Creators, and Public Service members get early entry before public session releases.</p>
+        </div>
+
+        <div class="card">
+          <span class="card-icon">🏁</span>
+          <h3>Car Meets &amp; Cruises</h3>
+          <p>Weekly themed car meets, spec ratings, highway cruises, and community clip showcases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments -->
+  <section id="departments">
+    <div class="container">
+      <div class="section-header">
+        <h2>Active Public Service Departments</h2>
+        <p>Apply in our Support Server to join our emergency response teams and unlock Early Access.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <span class="card-icon">🚓</span>
+          <h3>Law Enforcement (L.E.O)</h3>
+          <p>Patrol Greenville highways, run live DMV plate lookups, assist with startup checkpoints, and enforce traffic laws.</p>
+        </div>
+
+        <div class="card">
+          <span class="card-icon">🚒</span>
+          <h3>Fire Department</h3>
+          <p>Respond to vehicle collisions, structure fires, and hazardous roadway scenes with coordinated apparatus staging.</p>
+        </div>
+
+        <div class="card">
+          <span class="card-icon">🚑</span>
+          <h3>Emergency Medical (E.M.S)</h3>
+          <p>Provide realistic triage, medical stabilization, and emergency hospital transport during active sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Join -->
+  <section id="how-to-join">
+    <div class="container">
+      <div class="section-header">
+        <h2>How to Join a Session</h2>
+        <p>Get verified and into our private Greenville server in under two minutes.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">Step 01</div>
+          <h3>Join &amp; Read Rules</h3>
+          <p>Hop into our Discord server and review <strong>#rules</strong> and <strong>#banned-vehicles</strong>.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">Step 02</div>
+          <h3>Verify Your Roblox</h3>
+          <p>Complete Bloxlink verification in <strong>#verify</strong> to unlock all session and DMV channels.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">Step 03</div>
+          <h3>Register Your Ride</h3>
+          <p>Post your vehicle details and license plate in <strong>#vehicle-registration</strong>.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">Step 04</div>
+          <h3>Grab the Session Code</h3>
+          <p>Click <strong>Get Server Code</strong> in <strong>#server-1</strong> when a session opens and park at the Startup lot!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Rules -->
+  <section id="rules">
+    <div class="container">
+      <div class="section-header">
+        <h2>Core Session Rules</h2>
+        <p>Simple guidelines that keep roleplay fair and enjoyable for everyone.</p>
+      </div>
+
+      <div class="rules-box">
+        <div class="rule-item">
+          <span class="rule-tag">RULE 1</span>
+          <div><strong>No FRP, RDM, or VDM:</strong> Drive realistically, respect posted FRP speed limits, and never randomly ram or troll players.</div>
+        </div>
+        <div class="rule-item">
+          <span class="rule-tag">RULE 2</span>
+          <div><strong>Obey Peacetime Status:</strong> Strict Peacetime applies during Startup and Early Access until the Host runs <code>/release</code>.</div>
+        </div>
+        <div class="rule-item">
+          <span class="rule-tag">RULE 3</span>
+          <div><strong>No Banned Vehicles:</strong> Always check <strong>#banned-vehicles</strong> before spawning a car into a session.</div>
+        </div>
+        <div class="rule-item">
+          <span class="rule-tag">RULE 4</span>
+          <div><strong>Never Leak Session Codes:</strong> Sharing private server codes outside our Discord results in an immediate ban.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Discord Widget -->
+  <section id="live-discord">
+    <div class="container">
+      <div class="section-header">
+        <h2>Live Community Status</h2>
+        <p>See who is online right now and jump straight into the conversation.</p>
+      </div>
+
+      <div class="widget-wrap">
+        <!-- Replace YOUR_SERVER_ID_HERE with your Discord Server ID (Enable Server Settings -> Widget first) -->
+        <iframe
+          src="https://discord.com/widget?id=YOUR_SERVER_ID_HERE&theme=dark"
+          width="420"
+          height="460"
+          allowtransparency="true"
+          frameborder="0"
+          sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>
+        <strong>The Greenville Network</strong> &bull; Serving Roleplays Since November 2026
+      </p>
+      <p style="margin-top: 0.4rem;">
+        <a href="YOUR_MAIN_DISCORD_INVITE_HERE" target="_blank">Main Discord</a> &bull;
+        <a href="https://discord.gg/4E2EqunDW9" target="_blank">Support Server</a>
+      </p>
+      <p style="margin-top: 0.75rem; font-size: 0.8rem;">
+        Not affiliated with Roblox Corporation or Greenville, Wisconsin developers.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
